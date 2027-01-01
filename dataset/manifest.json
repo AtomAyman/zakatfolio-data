@@ -1,0 +1,49 @@
+{
+ "version": 2,
+ "generatedAt": "2027-01-01T14:59:38.615Z",
+ "counts": {
+  "tickers": 9406,
+  "companies": 7785,
+  "withBalanceSheet": 6375,
+  "prices": 7839,
+  "funds": 115
+ },
+ "files": {
+  "latest": "stocks-latest.json",
+  "history": {
+   "A": "history/A.json",
+   "B": "history/B.json",
+   "C": "history/C.json",
+   "D": "history/D.json",
+   "E": "history/E.json",
+   "F": "history/F.json",
+   "G": "history/G.json",
+   "H": "history/H.json",
+   "I": "history/I.json",
+   "J": "history/J.json",
+   "K": "history/K.json",
+   "L": "history/L.json",
+   "M": "history/M.json",
+   "N": "history/N.json",
+   "O": "history/O.json",
+   "P": "history/P.json",
+   "Q": "history/Q.json",
+   "R": "history/R.json",
+   "S": "history/S.json",
+   "T": "history/T.json",
+   "U": "history/U.json",
+   "V": "history/V.json",
+   "W": "history/W.json",
+   "X": "history/X.json",
+   "Y": "history/Y.json",
+   "Z": "history/Z.json",
+   "_": "history/_.json"
+  },
+  "engine": "engine.mjs",
+  "fxHistory": "fx/history.json"
+ },
+ "engine": {
+  "sha256": "11150c831906be31f759a665aa347c0b77e39634de58bd6891f2921d183cf5ec",
+  "bytes": 542583
+ }
+}
